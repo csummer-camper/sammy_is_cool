@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+hello i am sammy
+</title>  
+<!-- This is Pablo writing! Hi Sammy!
+ Everything in this below section is new. So read up!
+ We are styling our websites this week with fun colors and background images --> 
+  <style>
+  .spin{
+  animation: spin 4s linear infinite;  
+  }
+  .bounce{
+   animation: bounce 1s infinite;
+  }
+  .rainbow{
+    animation: rainbow 5s infinite;
+    border: 2px solid black; /*this makes the box*/
+    padding: 15px; /*this is the space between the border and the text*/
+    margin: 15px 0; /*this is the distance between each section*/
+    border-radius: 8px; /*this rounds the corners of the box*/
+  }
+  @keyframes rainbow{
+    0%{
+        background-color: red;
+    }
+
+    25%{
+        background-color: yellow;
+    }
+
+    50%{
+        background-color: green;
+    }
+
+    75%{
+        background-color: blue;
+    }
+
+    100%{
+        background-color: purple;
+    }
+  }
+  @keyframes bounce{
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-20px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+  }
+  @keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+  }   
+  /* this goes in <head>.
+   inside style and /style is where we tell
+    our computer to make our website look fun
+    DONT FORGET THAT IN BETWEEN STYLE AND /STYLE, EVERY LINE OF CODE ENDS IN ; 
+    REMEMBER ALL CODE ENDS IN ;
+    IF YOU FORGET ; YOUR CODE WILL NOT WORK*/
+    body{ /*this code is altering all code in between body and /body*/
+        background-color: orange; /*changes the background color of the whole website to orange*/
+        font-family:Arial, Helvetica, sans-serif; /*changes the font of the text*/
+        background-image: url(redpanda.jpg); /*adds an image to your background*/
+        background-repeat: no-repeat; /*stops your background from repeating across your whole website*/
+        background-attachment: fixed; /*keeps your image in one place no matter where you scroll*/
+        background-size: 1000px 1000px; /*changes the size of the background image*/
+    }
+    header{ 
+        /* this is making a box around your section in your code called header*/
+        border: 2px solid black; /*this makes the box*/
+        background-color: red; /*changes the background of the box*/
+        padding: 15px; /*this is the space between the border and the text*/
+        margin: 15px 0; /*this is the distance between each section*/
+        border-radius: 8px; /*this rounds the corners of the box*/
+    }
+    h1, p{ /*changes the styling for all h1 headers and p paragraph text*/
+        color: darkblue; /*changes all TEXT color to dark blue*/
+        font-size: 42px; /*changes all font size to 42*/
+        text-align: center; /*aligns text in the center*/
+    }
+  </style>
+  <!--This ends what you missed Sammy! If you have any questions, just ask Jacob or myself-->
+</head>
+<body>
+    <div class="rainbow">
+    Sammys Awesome Website!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+</div>
+<header>
+<h1>
+sammy's awsome website that is about stuff that is cool    
+</h1>
+<h2>
+welcome to my personal homepage!    
+</h2>    
+</header>
+<nav>
+<a href="https://www.google.com">google</a>        
+</nav>    
+<article>
+<h1>
+i am cool    
+</h1>
+<p>
+jude is cool    
+</p>    
+</article>
+<section>
+<h2>my goals</h2>
+<ul>
+    <li>
+        be cool 
+    </li>    
+    <li>
+     learn cool   
+    </li>
+    <li>
+     build my own cool website   
+    </li>
+</ul>
+
+
+</section>
+<aside>
+ <h3>fun fact</h3>
+ <p>
+i like minecraft    
+ </p>   
+</aside>
+<details>
+  <summary>click here for a secret</summary>
+  <p>congragalations! you are learning how websites are bilt</p>  
+</details>
+<h1>
+welcome    
+</h1>
+<h2>
+this is a website    
+</h2>
+<br>
+<p>
+my name is sammy    
+</p>
+<h6>
+bruh    
+</h6>
+<ol>
+<li>
+cool   
+</li>
+<li>
+cool    
+</li>
+<li>
+cool    
+</li>
+<li>
+cool    
+</li>    
+</ol>
+<table border="1">
+<tr>
+<th> anamals   </th>  
+<th> rating    </th> 
+<tr>
+    <td>cat    </td>
+    <td>9/10 </td>    
+</tr>
+<tr>
+<td>dog    
+</td>
+<td>
+10/10    
+</td>    
+<tr>
+<td>
+panda    
+</td>
+<td>
+11/10    
+</td>    
+</tr> 
+</tr>
+</table>
+<blockquote>
+i have a cool hat    
+</blockquote>
+<cite>
+abraham lincoln is cool    
+</cite>
+<p>
+sammy said yay write this <q>down</q>
+i am learning html <p>
+i am learning <abbr title="hypertext markup language"> html </abbr></p>    
+</p>    
+<figure>
+
+<img
+class = "spin"
+    src="redpanda.jpg"
+alt="a red panda"
+width="300">
+<figcaption>
+a spining red panda 
+</figcaption> 
+</figure>
+<img
+class = "bounce"
+src="redpanda.jpg"
+alt="a red panda"
+width="300">
+
+
+
+<figcaption>
+a bouncing red panda 
+</figcaption>
+
+
+   
+
+</figure>
+
+<br><br>
+
+<a href="https://www.nationalgeographic.com">
+    national geographic link
+</a>
+<audio controls>
+<source src="michael.mp3">    
+</audio>
+
+<audio controls>
+<source src="ricky.mp3">
+</audio>
+<video controls width="500">
+    <source src="myths.mp4" type="video/mp4">        
+</video>
+<embed
+src="https://www.wikipedia.org"
+width="400"
+height="300"
+>
+
+<embed
+src="https://www.holtoncreativesummer.org"
+width="500"
+height="500"
+>
+<footer>
+<p>
+  created by sammy 2026  
+</p>    
+</footer>
+</body>
+</html> 
