@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
+<title>
+hello i am sammy
+</title>  
+<!-- This is Pablo writing! Hi Sammy!
+ Everything in this below section is new. So read up!
+ We are styling our websites this week with fun colors and background images --> 
+  <style>
+    button {
+        padding:10px;
+        border-radius: 8px;
+    }
+  .spin{ 
+  animation: spin 4s linear infinite;  
+  }
+  .bounce{
+   animation: bounce 1s infinite;
+  }
+  .rainbow{
+    animation: rainbow 5s infinite;
+    border: 2px solid black; /*this makes the box*/
+    padding: 15px; /*this is the space between the border and the text*/
+    margin: 15px 0; /*this is the distance between each section*/
+    border-radius: 8px; /*this rounds the corners of the box*/
+  }
+  @keyframes rainbow{
+    0%{
+        background-color: red;
+    }
+
+    25%{
+        background-color: yellow;
+    }
+
+    50%{
+        background-color: green;
+    }
+
+    75%{
+        background-color: blue;
+    }
+
+    100%{
+        background-color: purple;
+    }
+  }
+  @keyframes bounce{
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-20px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+  }
+  @keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+  }   
+  /* this goes in <head>.
+   inside style and /style is where we tell
+    our computer to make our website look fun
+    DONT FORGET THAT IN BETWEEN STYLE AND /STYLE, EVERY LINE OF CODE ENDS IN ; 
+    REMEMBER ALL CODE ENDS IN ;
+    IF YOU FORGET ; YOUR CODE WILL NOT WORK*/
+    body{
+     /*this code is altering all code in between body and /body*/
+     
+        background-color: orange; /*changes the background color of the whole website to orange*/
+        font-family:Arial, Helvetica, sans-serif; /*changes the font of the text*/
+        background-image: url(redpanda.jpg); /*adds an image to your background*/
+        background-repeat: no-repeat; /*stops your background from repeating across your whole website*/
+        background-attachment: fixed; /*keeps your image in one place no matter where you scroll*/
+        background-size: 1000px 1000px; /*changes the size of the background image*/
+    }
+    header{ 
+        /* this is making a box around your section in your code called header*/
+        
+        border: 2px solid black; /*this makes the box*/
+        background-color: red; /*changes the background of the box*/
+        padding: 15px; /*this is the space between the border and the text*/
+        margin: 15px 0; /*this is the distance between each section*/
+        border-radius: 8px; /*this rounds the corners of the box*/
+    }
+    h1, p{ /*changes the styling for all h1 headers and p paragraph text*/
+        color: darkblue; /*changes all TEXT color to dark blue*/
+        font-size: 42px; /*changes all font size to 42*/
+        text-align: center; /*aligns text in the center*/
+    }
+  </style>
+  <!--This ends what you missed Sammy! If you have any questions, just ask Jacob or myself-->
+</head>
+<body>
+    <div class="rainbow">
+    Sammys Awesome Website!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+</div>
+<header>
+<h1>
+sammy's awsome website that is about stuff that is cool    
+</h1>
+<h2>
+welcome to my personal homepage!    
+</h2>    
+</header>
+<nav>
+<a href="https://www.google.com">google</a>        
+</nav>    
+<article>
+<h1>
+i am cool    
+</h1>
+<p>
+jude is cool    
+</p>    
+</article>
+<section>
+<h2>my goals</h2>
+<ul>
+    <li>
+        be cool 
+    </li>    
+    <li>
+     learn cool   
+    </li>
+    <li>
+     build my own cool website   
+    </li>
+</ul>
+
+
+</section>
+<aside>
+ <h3>fun fact</h3>
+ <p>
+i like minecraft    
+ </p>   
+</aside>
+<details>
+  <summary>click here for a secret</summary>
+  <p>congragalations! you are learning how websites are bilt</p>  
+</details>
+<h1>
+welcome    
+</h1>
+<h2>
+this is a website    
+</h2>
+<br>
+<p>
+my name is sammy    
+</p>
+<h6>
+bruh    
+</h6>
+<ol>
+<li>
+cool   
+</li>
+<li>
+cool    
+</li>
+<li>
+cool    
+</li>
+<li>
+cool    
+</li>    
+</ol>
+<table border="1">
+<tr>
+<th> anamals   </th>  
+<th> rating    </th> 
+<tr>
+    <td>cat    </td>
+    <td>9/10 </td>    
+</tr>
+<tr>
+<td>dog    
+</td>
+<td>
+10/10    
+</td>    
+<tr>
+<td>
+panda    
+</td>
+<td>
+11/10    
+</td>    
+</tr> 
+</tr>
+</table>
+<blockquote>
+i have a cool hat    
+</blockquote>
+<cite>
+abraham lincoln is cool    
+</cite>
+<p>
+sammy said yay write this <q>down</q>
+i am learning html <p>
+i am learning <abbr title="hypertext markup language"> html </abbr></p>    
+</p>    
+<figure>
+
+<img
+class = "spin"
+    src="redpanda.jpg"
+alt="a red panda"
+width="300">
+<figcaption>
+a spining red panda 
+</figcaption> 
+</figure>
+<img
+class = "bounce"
+src="redpanda.jpg"
+alt="a red panda"
+width="300">
+
+
+
+<figcaption>
+a bouncing red panda 
+</figcaption>
+
+
+   
+
+</figure>
+
+<br><br>
+
+<a href="https://www.nationalgeographic.com">
+    national geographic link
+</a>
+<audio controls>
+<source src="michael.mp3">    
+</audio>
+
+<audio controls>
+<source src="ricky.mp3">
+</audio>
+<video controls width="500">
+    <source src="myths.mp4" type="video/mp4">        
+</video>
+<embed
+src="https://www.wikipedia.org"
+width="400"
+height="300"
+>
+<embed
+src="https://www.holtoncreativesummer.org"
+width="500"
+height="500"
+>
+<ol>
+ <li>pablo</li>
+<li>thomas</li>
+<li>maddie</li>
+<li>jacob</li>    
+</ol>
+<table border="1">
+<tr>
+<th>anamals</th>
+<th>ratings</th>    
+</tr>
+<tr>
+    <td>cats</td>
+    <td>9/10</td>
+</tr>
+<tr>
+    <td>dogs</td>
+    <td>10/10</td>
+    </tr>
+    <td>panda</td>
+<td>11/10</td>
+</tr>
+</table>
+  <footer>
+<p>
+  created by sammy 2026  
+</p>    
+</footer>  
+
+</table>
+<p>
+    i am writeing
+    <abbr title="hypertext markup language">
+     html   
+    </abbr>
+</p>
+<footer>
+<p>
+  created by sammy 2026  
+</p>    
+<p> pablo says<q>write code</q>
+evryday</p>
+<blockquote>e=mc2</blockquote>
+<cite>albert einstine</cite>
+<p align="center">im cool</p>
+</footer>
+<figure>
+    <img
+  src="soccer.jpg"
+  alt="fifa world cup"
+  width="300">
+  <figcaption>i like fifa world cup</figcaption>
+  <figure>
+    <img
+  src="minecraft.jpg"
+  alt="mnecraft"
+  width="300">
+  <figcaption>minecraft</figcaption>  
+</figure>  
+</figure> 
+<a href="https://www.poki.com">
+    visit poki!!!!!!!
+</a>
+<a href="https://www.youtube.com">
+    visit youtube!!!
+</a>
+<audio controls>
+  <source src="sonic.mp3">
+</audio>
+<audio controls>
+  <source src="kirby.mp3">
+</audio>
+<audio controls>
+  <source src="sonic2.mp3">
+</audio>
+<audio controls>
+  <source src="mario.mp3">
+</audio>
+<audio controls>
+  <source src="mario2.mp3">
+</audio>
+
+
+<video controls>
+    <source src="chickien.mp4" type="video/mp4">
+</video>
+<video controls>
+    <source src="myths2.mp4" type="video/mp4">
+</video>
+<audio controls>
+  <source src="mariokart.mp3">
+</audio>
+<audio controls>
+  <source src="mariokart2.mp3">
+</audio>
+<audio controls>
+  <source src="mariokart3.mp3">
+</audio>
+<audio controls>
+  <source src="mariokart4.mp3">
+</audio>
+
+<video controls>
+    <source src="twd98.mp4" type="video/mp4">
+</video>
+<video controls>
+    <source src="skip.mp4" type="video/mp4">
+   </video>
+  <video controls>
+    <source src="mrbeast.mp4" type="video/mp4">
+   </video>
+  <video controls>
+    <source src="mrbeast2.mp4" type="video/mp4">
+   </video>
+   <video controls>
+    <source src="eaglercraft.mp4" type="video/mp4">
+   </video> 
+   <video controls>
+    <source src="myths3.mp4" type="video/mp4">
+   </video>
+   <video controls>
+    <source src="myths4.mp4" type="video/mp4">
+   </video>
+   <video controls>
+    <source src="myths5.mp4" type="video/mp4">
+   </video>
+   <video controls>
+    <source src="weirdal.mp4" type="video/mp4">
+   </video> 
+   <video controls>
+    <source src="amnesia.mp4" type="video/mp4">
+   </video>
+   <video controls>
+    <source src="myths6.mp4" type="video/mp4">
+   </video> 
+   <video controls>
+    <source src="myths7.mp4" type="video/mp4">
+   </video>
+   <video controls>
+    <source src="myths8.mp4" type="video/mp4">
+   </video> 
+   <audio controls>
+    <source src="f-zero.mp3"
+   </audio>
+<iframe
+src="https://classic.minecraft.net"
+width="1000"
+height="500">
+</iframe>
+<iframe
+src=<"https://minecraft.wiki"
+width="1000"
+height="500">
+</iframe>
+<header>
+  <h1>sammy's awsome website</h1>
+  <h2>welcome to my homepage!</h2>
+  <p>
+    i am cool
+  </p>  
+</header>
+<nav>
+<a href="https://www.mathplayground.com/">math playground </a>   
+<a href="https://www.minecraft.wiki/">minecraft wiki </a>   
+<a href="https://www.eaglercraft.com/"> eagle craft</a>   
+</nav>
+<article>
+  <h2>i like minecraft </h2>
+  <p>
+   minecraft is cool because you can make stuff and go on adverters. 
+  </p>  
+</article>
+<section>
+    <h2>my goals</h2>
+    <ul>
+     <li>learn html</li>
+     <li>learn css</li>
+     <li>build my own website</li>   
+    </ul>
+</section>
+<aside>
+    <h3>fun fact!</h3>
+    <p>
+      cool peaple are cool  
+    </p>
+</aside>
+<details>
+<summary>click here!</summary>
+<p>
+   cool peaple are cool 
+</p>
+</details>
+<footer>
+    <p>
+      created by sammy (c) 2026   
+    </p>
+</footer>
+<img src="preston.webp" alt="preston" width="300">
+<a href="https://www.minecraft.net/en-us/store/minecraft-deluxe-collection-pc?OCID=cmmx0j7bkem_SEM_GA_MinecraftAcquisitionUSTraffic_Branded_Minecraft-Creative3-GBL&gad_source=1&gad_campaignid=24015787906&gbraid=0AAAAAC-2-qA2tF3Ne4jht-2RYe12T2n0H&gclid=EAIaIQobChMIsdTH7brmlQMVx01HAR1zTDduEAAYASAAEgLlZ_D_BwE&tabs=%7B%22details%22%3A0%7D">
+<button class="rainbow">
+  minecraft launcher  
+</button>
+<embed
+src="https://www.onlinegames.io"
+width="1000"
+height="500"
+</a>
+
+
+
+
+</body>
+
+
+
+</html> 
